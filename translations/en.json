@@ -1,0 +1,233 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "testimonials": "Reviews",
+    "faq": "FAQ",
+    "buyNow": "Buy Now — 40% Off",
+    "logo": "SafeBreak Pro"
+  },
+  "hero": {
+    "badge": "⭐ Trusted by 50,000+ Drivers Worldwide",
+    "headline": "Escape Any Emergency.",
+    "headlineAccent": "In Seconds.",
+    "subheadline": "The compact car safety tool that breaks windows and cuts seatbelts — because emergencies don't wait, and neither should you.",
+    "cta": "Get Yours Now — Save 40%",
+    "ctaSub": "Free shipping · 30-day money back guarantee",
+    "stockAlert": "⚡ Only 47 units left in stock!",
+    "timerLabel": "Limited deal ends in:",
+    "trustBadges": {
+      "secure": "Secure Checkout",
+      "guarantee": "30-Day Guarantee",
+      "shipping": "Free Shipping",
+      "certified": "Safety Certified"
+    },
+    "scrollHint": "See why 50K+ drivers choose SafeBreak Pro",
+    "mockup": {
+      "windowBreaker": "Window Breaker",
+      "beltCutter": "Belt Cutter"
+    }
+  },
+  "problem": {
+    "sectionTag": "Why You Need This",
+    "headline": "Seconds Can Save Your Life.",
+    "subheadline": "Every year, thousands of people are trapped in their cars after accidents. The difference between life and death is having the right tool.",
+    "scenarios": [
+      {
+        "icon": "droplets",
+        "title": "Car Submerged in Water",
+        "description": "When a car sinks, water pressure makes doors impossible to open. You have less than 60 seconds before it's too late. A window breaker is your only exit."
+      },
+      {
+        "icon": "scissors",
+        "title": "Seatbelt Jammed",
+        "description": "Impact can weld seatbelt locks shut. After a crash, a stuck seatbelt traps you in a burning or sinking vehicle while seconds tick away."
+      },
+      {
+        "icon": "flame",
+        "title": "Post-Crash Fire",
+        "description": "Fuel fires can start within seconds of a serious accident. Every moment spent struggling with a door or seatbelt is a moment closer to tragedy."
+      },
+      {
+        "icon": "zap-off",
+        "title": "Electrical Failure",
+        "description": "Modern cars rely on electricity to unlock windows and doors. A short circuit after an accident means you can't get out the normal way."
+      }
+    ],
+    "callout": "In every one of these scenarios, the first 60 seconds determine everything. SafeBreak Pro gives you those seconds back."
+  },
+  "features": {
+    "sectionTag": "What's Inside",
+    "headline": "Two Life-Saving Tools. One Pocket-Sized Device.",
+    "subheadline": "Engineered for the worst moments — so you're ready before they happen.",
+    "items": [
+      {
+        "icon": "hammer",
+        "title": "Tungsten Window Breaker",
+        "description": "Military-grade tungsten tip concentrates force to a single point, shattering tempered glass with one sharp strike — no hesitation, no effort."
+      },
+      {
+        "icon": "scissors",
+        "title": "Stainless Steel Belt Cutter",
+        "description": "Razor-sharp recessed blade slices through nylon seatbelts in one smooth motion — even under tension from a crash."
+      },
+      {
+        "icon": "package",
+        "title": "Ultra Compact Design",
+        "description": "Fits in your palm, your glove box, or clipped to your sun visor. So small you'll forget it's there — until you desperately need it."
+      },
+      {
+        "icon": "shield",
+        "title": "Aircraft-Grade Durability",
+        "description": "Aluminum alloy body built to withstand extreme temperatures, moisture, and impact. Built to last a decade, ready in a second."
+      },
+      {
+        "icon": "zap",
+        "title": "One-Strike Activation",
+        "description": "No buttons, no setup, no thinking required. In a panic situation, simplicity saves lives. Strike and you're free."
+      },
+      {
+        "icon": "star",
+        "title": "Emergency Reflective Strip",
+        "description": "Built-in reflective strip helps rescuers locate you in the dark. Because when it's an emergency, every detail matters."
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionTag": "Simple to Use",
+    "headline": "Three Steps to Freedom.",
+    "subheadline": "Even in the worst panic, SafeBreak Pro is designed so that anyone can use it instantly.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Grab It",
+        "description": "Keep SafeBreak Pro within reach — clipped to your visor, in your door pocket, or on your keychain. When emergency strikes, grab it instantly."
+      },
+      {
+        "number": "02",
+        "title": "Strike the Corner",
+        "description": "Press the tungsten tip firmly against the corner of the window glass — the weakest point. One sharp strike and the window shatters safely outward."
+      },
+      {
+        "number": "03",
+        "title": "Cut and Escape",
+        "description": "Hook the belt cutter blade under your seatbelt and pull. The razor blade slices through in one motion. You're free. You survive."
+      }
+    ],
+    "note": "The entire process takes under 10 seconds. Practice once and it becomes instinct."
+  },
+  "why": {
+    "sectionTag": "Don't Wait",
+    "headline": "Every Car. Every Driver. Every Trip.",
+    "subheadline": "You wear a seatbelt every drive. You have a spare tire. SafeBreak Pro is the safety tool you didn't know was missing.",
+    "stats": [
+      { "value": "50K+", "label": "Drivers Protected" },
+      { "value": "<10s", "label": "Time to Escape" },
+      { "value": "4.9★", "label": "Average Rating" },
+      { "value": "99%", "label": "Recommend It" }
+    ],
+    "points": [
+      "Traffic accidents happen every 60 seconds in the US alone",
+      "Window breakers and belt cutters are standard equipment in emergency services",
+      "Water pressure locks car doors after just 2 inches of submersion",
+      "Most people are never prepared — until it's too late",
+      "A single tool can be the difference between a story you tell, and one others tell about you"
+    ],
+    "cta": "Protect My Family Today"
+  },
+  "testimonials": {
+    "sectionTag": "Real Stories",
+    "headline": "People Who Are Grateful They Had It.",
+    "verified": "Verified",
+    "trustBar": {
+      "rating": "4.9",
+      "outOf": "/ 5",
+      "reviews": "Based on 2,847 reviews",
+      "sold": "50,000+ units sold"
+    },
+    "items": [
+      {
+        "name": "Michael T.",
+        "location": "Houston, TX",
+        "rating": 5,
+        "text": "My car skidded off a bridge in heavy rain. I was underwater in seconds. The door wouldn't budge. I grabbed my SafeBreak Pro, hit the window once, and swam out. I'm alive because of this tool. Every single person needs one of these."
+      },
+      {
+        "name": "Sarah L.",
+        "location": "Chicago, IL",
+        "rating": 5,
+        "text": "I bought it mostly for peace of mind. Three months later, I was in a rear-end collision and my seatbelt locked completely. I couldn't move. One pull with the belt cutter and I was out before the car caught fire. I've bought 4 more for my family."
+      },
+      {
+        "name": "David R.",
+        "location": "Miami, FL",
+        "rating": 5,
+        "text": "As a first responder, I've seen what happens when people are trapped. I carry SafeBreak Pro personally and recommend it to every driver I meet. The quality is outstanding — this isn't a toy, it's a serious safety tool."
+      },
+      {
+        "name": "Jennifer K.",
+        "location": "Seattle, WA",
+        "rating": 5,
+        "text": "Bought this after a close call in a flash flood. Fits perfectly on my visor. My teenage daughter just got her license and I made sure she has one too. The peace of mind alone is worth every penny."
+      }
+    ]
+  },
+  "faq": {
+    "sectionTag": "Questions",
+    "headline": "Everything You Need to Know.",
+    "items": [
+      {
+        "q": "Does the window breaker actually work?",
+        "a": "Yes. The tungsten tip is engineered to concentrate force on a tiny area, creating enough pressure to shatter tempered automotive glass with a single strike. It's the same mechanism used in professional rescue tools. We recommend striking the corner of the window for fastest results."
+      },
+      {
+        "q": "Will the seatbelt cutter work after a crash?",
+        "a": "Absolutely. The recessed stainless steel blade is designed to cut through nylon webbing — even under tension. It doesn't matter if the seatbelt is stretched, twisted, or locked. One smooth motion through the blade and you're free."
+      },
+      {
+        "q": "How do I store it in my car?",
+        "a": "We recommend attaching it to your sun visor, keeping it in your door pocket, or clipping it to your center console. The key is: always reachable, always visible. Don't bury it in your trunk or glove box where panic could prevent you from finding it."
+      },
+      {
+        "q": "Is it legal to carry?",
+        "a": "Yes, in virtually all jurisdictions. SafeBreak Pro is a safety tool, not a weapon. It's similar to having a tire iron or first aid kit in your car — entirely legal and encouraged."
+      },
+      {
+        "q": "What if I drop it in the water?",
+        "a": "SafeBreak Pro is waterproof and floats. The bright color and reflective strip also help you locate it quickly in chaotic or low-light conditions."
+      },
+      {
+        "q": "How long does it last?",
+        "a": "The tungsten tip and steel blade don't wear out under normal conditions. The tool is built to last 10+ years. We recommend checking it annually as part of your car safety check."
+      },
+      {
+        "q": "Do you offer a guarantee?",
+        "a": "Yes. We offer a full 30-day money-back guarantee, no questions asked. If you're not satisfied for any reason, contact us and we'll refund you completely."
+      },
+      {
+        "q": "How fast is shipping?",
+        "a": "Standard shipping takes 3-7 business days. Expedited 2-day shipping is available at checkout. We ship worldwide."
+      }
+    ]
+  },
+  "finalCta": {
+    "headline": "Don't Wait for an Emergency",
+    "headlineAccent": "to Wish You Had One.",
+    "subheadline": "SafeBreak Pro is $29.99 — less than a tank of gas. The question isn't whether you can afford it. It's whether you can afford not to have it.",
+    "cta": "Get SafeBreak Pro Now — 40% Off",
+    "ctaSub": "Free shipping · 30-day guarantee · Ships today",
+    "guarantee": "100% Money-Back Guarantee",
+    "urgency": "🔥 Price goes up when timer hits zero"
+  },
+  "floating": {
+    "label": "Buy Now",
+    "price": "$29.99",
+    "originalPrice": "$49.99",
+    "save": "Save 40%"
+  },
+  "footer": {
+    "tagline": "SafeBreak Pro — Because every second counts.",
+    "rights": "© 2024 SafeBreak Pro. All rights reserved.",
+    "links": ["Privacy Policy", "Terms of Service", "Contact Us", "Refund Policy"]
+  }
+}
